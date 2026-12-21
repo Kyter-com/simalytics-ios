@@ -590,7 +590,7 @@ fi
 			repositoryURL = "https://github.com/auth0/SimpleKeychain";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 1.2.0;
+				minimumVersion = 1.4.0;
 			};
 		};
 		C28ACD4032DD427BAD18A2EA /* XCRemoteSwiftPackageReference "sentry-cocoa" */ = {
